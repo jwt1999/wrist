@@ -56,7 +56,7 @@
     "@dcloudio/uni-ui": "^1.5.11",
     "deep-pick-omit": "^1.2.1",
     "destr": "^2.0.5",
-    "pinia": "^3.0.3",
+    "pinia": "^2.1.0",
     "pinia-plugin-persistedstate": "^4.5.0",
     "sass-loader": "^16.0.5",
     "vue": "^3.4.21",
